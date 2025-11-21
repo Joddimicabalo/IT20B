@@ -50,13 +50,15 @@ arr3 = [8,6,2,3];
 
 function arrayTraverse(arr){
 
-    output = "";
+    output = "";    
         for(i=0 ; i<arr.length; i++){
             output += arr[i] + " ";
         }
     console.log(output);
 
 }
+   
+
 
 arrayTraverse(arr1);
 arrayTraverse(arr2);
